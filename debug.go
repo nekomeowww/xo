@@ -31,7 +31,7 @@ func PrintJSON(inputs ...interface{}) {
 //
 // NOTICE: newline control character is included.
 func SprintJSON(inputs ...interface{}) string {
-	strSlice := make([]string, 0)
+	strSlice := make([]string, 0, len(inputs))
 
 	for _, v := range inputs {
 		b, _ := json.MarshalIndent(v, "", "  ")
